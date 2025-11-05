@@ -1,0 +1,15 @@
+{
+  "name": "test-drive-client",
+  "version": "1.0.0",
+  "dependencies": {
+    "axios": "^1.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.1",
+    "react-scripts": "^5.0.1"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build"
+  }
+}
